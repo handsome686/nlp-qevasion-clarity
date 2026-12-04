@@ -92,6 +92,43 @@ def h2(doc, text):
                 align=WD_ALIGN_PARAGRAPH.LEFT, before=8, after=4, keep=True)
 
 
+def add_hyperlink(paragraph, url, text, size=11, font="Times New Roman"):
+    """在段落末尾插一个真正可点的外链（python-docx 没有现成 API，手写 w:hyperlink）。"""
+    from docx.opc.constants import RELATIONSHIP_TYPE as RT
+    r_id = paragraph.part.relate_to(url, RT.HYPERLINK, is_external=True)
+    hl = OxmlElement("w:hyperlink")
+    hl.set(qn("r:id"), r_id)
+    run = OxmlElement("w:r")
+    rPr = OxmlElement("w:rPr")
+
+    rFonts = OxmlElement("w:rFonts")
+    rFonts.set(qn("w:ascii"), font)
+    rFonts.set(qn("w:hAnsi"), font)
+    rPr.append(rFonts)
+
+    for tag in ("w:sz", "w:szCs"):
+        el = OxmlElement(tag)
+        el.set(qn("w:val"), str(int(size * 2)))
+        rPr.append(el)
+
+    color = OxmlElement("w:color")
+    color.set(qn("w:val"), "0563C1")
+    rPr.append(color)
+
+    u = OxmlElement("w:u")
+    u.set(qn("w:val"), "single")
+    rPr.append(u)
+
+    run.append(rPr)
+    t = OxmlElement("w:t")
+    t.text = text
+    t.set(qn("xml:space"), "preserve")
+    run.append(t)
+    hl.append(run)
+    paragraph._p.append(hl)
+    return hl
+
+
 def fig(doc, path, caption, width=14.2):
     """图与图题放进同一段落，避免分页拆开。"""
     p = doc.add_paragraph()

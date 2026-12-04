@@ -106,6 +106,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--message", default=None)
+    ap.add_argument("--update", action="store_true",
+                    help="在已有提交之上增量更新（带 parent，正常快进）")
     args = ap.parse_args()
 
     files = git_ls_files()
@@ -122,7 +124,11 @@ def main():
     me = api("GET", "/user", token)
     print("登录身份：", me["login"])
 
-    ensure_not_empty(token)
+    head = None
+    if args.update:
+        head = api("GET", f"/repos/{OWNER}/{REPO}/commits/main", token)
+    else:
+        ensure_not_empty(token)
 
     entries = []
     for i, rel in enumerate(files, 1):
@@ -136,16 +142,21 @@ def main():
                         "sha": blob["sha"]})
         print(f"  [{i}/{len(files)}] {rel}  {len(raw)} B  -> {blob['sha'][:8]}")
 
-    tree = api("POST", f"/repos/{OWNER}/{REPO}/git/trees", token,
-               {"tree": entries})
+    tree_payload = {"tree": entries}
+    if head:
+        tree_payload["base_tree"] = head["commit"]["tree"]["sha"]
+    tree = api("POST", f"/repos/{OWNER}/{REPO}/git/trees", token, tree_payload)
     print("tree:", tree["sha"])
 
     msg = args.message or git("log", "-1", "--format=%B").strip() or "initial commit"
-    commit = api("POST", f"/repos/{OWNER}/{REPO}/git/commits", token, {
+    commit_payload = {
         "message": msg,
         "tree": tree["sha"],
         "author": {"name": "handsome686", "email": "cong_xin@foxmail.com"},
-    })
+    }
+    if head:
+        commit_payload["parents"] = [head["sha"]]
+    commit = api("POST", f"/repos/{OWNER}/{REPO}/git/commits", token, commit_payload)
     print("commit:", commit["sha"])
 
     # 空仓库没有 ref，先建；已存在就更新
@@ -154,7 +165,7 @@ def main():
             {"ref": "refs/heads/main", "sha": commit["sha"]})
     except RuntimeError:
         api("PATCH", f"/repos/{OWNER}/{REPO}/git/refs/heads/main", token,
-            {"sha": commit["sha"], "force": True})
+            {"sha": commit["sha"], "force": args.update is False})
     print("refs/heads/main 已指向", commit["sha"][:8])
     print(f"完成：https://github.com/{OWNER}/{REPO}")
 

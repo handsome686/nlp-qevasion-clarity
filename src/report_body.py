@@ -5,7 +5,7 @@ import os
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 
 TITLE = "回避的层级与边界：QEvasion 上的清晰度分类与跨场景迁移分析"
-GITHUB = "https://github.com/cong-xin-hx/nlp-qevasion-clarity"
+GITHUB = "https://github.com/handsome686/nlp-qevasion-clarity"
 
 
 def write(doc, R):
@@ -275,8 +275,7 @@ def write(doc, R):
     p.paragraph_format.first_line_indent = R.Pt(24)
     p.paragraph_format.space_before = R.Pt(2)
     p.paragraph_format.space_after = R.Pt(2)
-    r = p.add_run(GITHUB)
-    R.set_run(r, 11, False, "Times New Roman")
+    R.add_hyperlink(p, GITHUB, GITHUB, size=11)
 
     para(doc, "仓库里 src/ 目录放了八个脚本：prepare.py 负责下载与划分，baselines.py 跑多数类基线和 TF-IDF，bert_finetune.py 做句对微调，transfer.py 与 transfer_bert.py 跑迁移，extension.py 做标签层级的三组对照，figures.py 和 build_report.py 生成本文的图与表。results/ 目录放全部中间结果，包括每个模型的 metrics_*.json、混淆矩阵 csv、预测文件和训练日志；报告里的每个数字都能从这些文件里重新算出来，表 2 到表 6 由 build_report.py 直接读 json 生成，不是手抄的。README 写了环境（Python 3.11、torch 2.6、transformers 4.46、scikit-learn 1.9）、数据下载方式和逐条运行命令。")
     run_png = os.path.join(R.FIG, "fig7_run.png")
