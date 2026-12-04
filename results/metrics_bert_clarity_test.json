@@ -1,0 +1,52 @@
+{
+  "tag": "bert_clarity_test",
+  "n": 308,
+  "accuracy": 0.6981,
+  "macro_f1": 0.6007,
+  "weighted_f1": 0.6933,
+  "classes": [
+    "Clear Reply",
+    "Ambivalent",
+    "Clear Non-Reply"
+  ],
+  "per_class": [
+    {
+      "class": "Clear Reply",
+      "precision": 0.5068,
+      "recall": 0.4684,
+      "f1": 0.4868,
+      "support": 79
+    },
+    {
+      "class": "Ambivalent",
+      "precision": 0.7731,
+      "recall": 0.8107,
+      "f1": 0.7915,
+      "support": 206
+    },
+    {
+      "class": "Clear Non-Reply",
+      "precision": 0.5789,
+      "recall": 0.4783,
+      "f1": 0.5238,
+      "support": 23
+    }
+  ],
+  "confusion": [
+    [
+      37,
+      39,
+      3
+    ],
+    [
+      34,
+      167,
+      5
+    ],
+    [
+      2,
+      10,
+      11
+    ]
+  ]
+}

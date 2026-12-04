@@ -1,0 +1,14 @@
+model=C:\Users\11574\Desktop\NLP大作业\models\bert-base-uncased epochs=3 batch=8 max_len=256 lr=3e-05 seed=42 train=3103 dev=345 test=308
+  [bert_clarity] ep1 step 100/388 loss=0.9284
+  [bert_clarity] ep1 step 200/388 loss=0.9021
+  [bert_clarity] ep1 step 300/388 loss=0.8731
+  [bert_clarity] ep1 done in 332.2s dev macro-F1=0.5504
+  [bert_clarity] ep2 step 100/388 loss=0.6794
+  [bert_clarity] ep2 step 200/388 loss=0.6730
+  [bert_clarity] ep2 step 300/388 loss=0.6850
+  [bert_clarity] ep2 done in 332.1s dev macro-F1=0.6241
+  [bert_clarity] ep3 step 100/388 loss=0.5075
+  [bert_clarity] ep3 step 200/388 loss=0.5064
+  [bert_clarity] ep3 step 300/388 loss=0.4996
+  [bert_clarity] ep3 done in 332.4s dev macro-F1=0.6272
+  [bert_clarity] best epoch=3 dev macro-F1=0.6272

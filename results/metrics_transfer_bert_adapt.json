@@ -1,0 +1,41 @@
+{
+  "tag": "transfer_bert_adapt",
+  "n": 2000,
+  "accuracy": 0.767,
+  "macro_f1": 0.7663,
+  "weighted_f1": 0.7659,
+  "classes": [
+    "Clear Reply",
+    "Clear Non-Reply"
+  ],
+  "per_class": [
+    {
+      "class": "Clear Reply",
+      "precision": 0.7232,
+      "recall": 0.845,
+      "f1": 0.7794,
+      "support": 974
+    },
+    {
+      "class": "Clear Non-Reply",
+      "precision": 0.8248,
+      "recall": 0.693,
+      "f1": 0.7532,
+      "support": 1026
+    }
+  ],
+  "confusion": [
+    [
+      823,
+      151
+    ],
+    [
+      315,
+      711
+    ]
+  ],
+  "pred_dist": {
+    "Clear Reply": 0.569,
+    "Clear Non-Reply": 0.431
+  }
+}

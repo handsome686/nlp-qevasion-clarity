@@ -1,0 +1,126 @@
+{
+  "reuse": {
+    "tag": "transfer_bert_reuse",
+    "n": 2000,
+    "accuracy": 0.3665,
+    "macro_f1": 0.3513,
+    "weighted_f1": 0.3425,
+    "classes": [
+      "Clear Reply",
+      "Clear Non-Reply"
+    ],
+    "per_class": [
+      {
+        "class": "Clear Reply",
+        "precision": 0.646,
+        "recall": 0.7474,
+        "f1": 0.693,
+        "support": 974
+      },
+      {
+        "class": "Clear Non-Reply",
+        "precision": 0.8333,
+        "recall": 0.0049,
+        "f1": 0.0097,
+        "support": 1026
+      }
+    ],
+    "confusion": [
+      [
+        728,
+        1
+      ],
+      [
+        399,
+        5
+      ]
+    ],
+    "pred_dist": {
+      "Clear Reply": 0.5635,
+      "Ambivalent": 0.4335,
+      "Clear Non-Reply": 0.003
+    }
+  },
+  "adapt": {
+    "tag": "transfer_bert_adapt",
+    "n": 2000,
+    "accuracy": 0.767,
+    "macro_f1": 0.7663,
+    "weighted_f1": 0.7659,
+    "classes": [
+      "Clear Reply",
+      "Clear Non-Reply"
+    ],
+    "per_class": [
+      {
+        "class": "Clear Reply",
+        "precision": 0.7232,
+        "recall": 0.845,
+        "f1": 0.7794,
+        "support": 974
+      },
+      {
+        "class": "Clear Non-Reply",
+        "precision": 0.8248,
+        "recall": 0.693,
+        "f1": 0.7532,
+        "support": 1026
+      }
+    ],
+    "confusion": [
+      [
+        823,
+        151
+      ],
+      [
+        315,
+        711
+      ]
+    ],
+    "pred_dist": {
+      "Clear Reply": 0.569,
+      "Clear Non-Reply": 0.431
+    }
+  },
+  "target_only": {
+    "tag": "transfer_bert_targetonly",
+    "n": 2000,
+    "accuracy": 0.7825,
+    "macro_f1": 0.7823,
+    "weighted_f1": 0.7821,
+    "classes": [
+      "Clear Reply",
+      "Clear Non-Reply"
+    ],
+    "per_class": [
+      {
+        "class": "Clear Reply",
+        "precision": 0.7479,
+        "recall": 0.8347,
+        "f1": 0.7889,
+        "support": 974
+      },
+      {
+        "class": "Clear Non-Reply",
+        "precision": 0.8237,
+        "recall": 0.7329,
+        "f1": 0.7757,
+        "support": 1026
+      }
+    ],
+    "confusion": [
+      [
+        813,
+        161
+      ],
+      [
+        274,
+        752
+      ]
+    ],
+    "pred_dist": {
+      "Clear Reply": 0.5435,
+      "Clear Non-Reply": 0.4565
+    }
+  }
+}

@@ -1,0 +1,6 @@
+  [adapt] ep1 loss=1.0264
+  [adapt] ep2 loss=0.5015
+  [adapt] ep3 loss=0.3177
+  [target_only] ep1 loss=0.7479
+  [target_only] ep2 loss=0.4861
+  [target_only] ep3 loss=0.3194

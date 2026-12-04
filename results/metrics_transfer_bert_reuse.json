@@ -1,0 +1,42 @@
+{
+  "tag": "transfer_bert_reuse",
+  "n": 2000,
+  "accuracy": 0.3665,
+  "macro_f1": 0.3513,
+  "weighted_f1": 0.3425,
+  "classes": [
+    "Clear Reply",
+    "Clear Non-Reply"
+  ],
+  "per_class": [
+    {
+      "class": "Clear Reply",
+      "precision": 0.646,
+      "recall": 0.7474,
+      "f1": 0.693,
+      "support": 974
+    },
+    {
+      "class": "Clear Non-Reply",
+      "precision": 0.8333,
+      "recall": 0.0049,
+      "f1": 0.0097,
+      "support": 1026
+    }
+  ],
+  "confusion": [
+    [
+      728,
+      1
+    ],
+    [
+      399,
+      5
+    ]
+  ],
+  "pred_dist": {
+    "Clear Reply": 0.5635,
+    "Ambivalent": 0.4335,
+    "Clear Non-Reply": 0.003
+  }
+}

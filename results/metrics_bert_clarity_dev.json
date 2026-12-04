@@ -1,0 +1,52 @@
+{
+  "tag": "bert_clarity_dev",
+  "n": 345,
+  "accuracy": 0.6435,
+  "macro_f1": 0.6272,
+  "weighted_f1": 0.6455,
+  "classes": [
+    "Clear Reply",
+    "Ambivalent",
+    "Clear Non-Reply"
+  ],
+  "per_class": [
+    {
+      "class": "Clear Reply",
+      "precision": 0.4956,
+      "recall": 0.5333,
+      "f1": 0.5138,
+      "support": 105
+    },
+    {
+      "class": "Ambivalent",
+      "precision": 0.72,
+      "recall": 0.7024,
+      "f1": 0.7111,
+      "support": 205
+    },
+    {
+      "class": "Clear Non-Reply",
+      "precision": 0.6875,
+      "recall": 0.6286,
+      "f1": 0.6567,
+      "support": 35
+    }
+  ],
+  "confusion": [
+    [
+      56,
+      47,
+      2
+    ],
+    [
+      53,
+      144,
+      8
+    ],
+    [
+      4,
+      9,
+      22
+    ]
+  ]
+}

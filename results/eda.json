@@ -1,0 +1,65 @@
+{
+  "sizes": {
+    "train": 3103,
+    "dev": 345,
+    "test": 308
+  },
+  "clarity_dist": {
+    "train": {
+      "Clear Reply": 1052,
+      "Ambivalent": 2040,
+      "Clear Non-Reply": 356
+    },
+    "test": {
+      "Clear Reply": 79,
+      "Ambivalent": 206,
+      "Clear Non-Reply": 23
+    }
+  },
+  "evasion_dist": {
+    "Explicit": 1052,
+    "Implicit": 488,
+    "Dodging": 706,
+    "General": 386,
+    "Deflection": 381,
+    "Partial/half-answer": 79,
+    "Declining to answer": 145,
+    "Claims ignorance": 119,
+    "Clarification": 92
+  },
+  "ans_len": {
+    "overall_median": 207.0,
+    "overall_mean": 293.6,
+    "by_clarity": {
+      "Clear Reply": {
+        "median": 194.0,
+        "mean": 272.0
+      },
+      "Ambivalent": {
+        "median": 243.5,
+        "mean": 331.9
+      },
+      "Clear Non-Reply": {
+        "median": 39.5,
+        "mean": 137.8
+      }
+    }
+  },
+  "q_len_median": 50.0,
+  "leakage": {
+    "dev_rows_interview_seen_in_train": 0.9913,
+    "test_rows_interview_seen_in_train": 0.3831,
+    "test_interviews": 56,
+    "test_interviews_seen_in_train": 0.6964,
+    "n_presidents": 4,
+    "president_dist": {
+      "Donald J. Trump": 1325,
+      "Barack Obama": 1010,
+      "George W. Bush": 714,
+      "Joseph R. Biden": 399
+    },
+    "n_interviews": 287
+  },
+  "frac_gt_256_words": 0.4365,
+  "q_plus_a_gt_256": 0.5003
+}

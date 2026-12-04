@@ -1,0 +1,52 @@
+{
+  "tag": "tfidf_test",
+  "n": 308,
+  "accuracy": 0.5617,
+  "macro_f1": 0.3803,
+  "weighted_f1": 0.5513,
+  "classes": [
+    "Clear Reply",
+    "Ambivalent",
+    "Clear Non-Reply"
+  ],
+  "per_class": [
+    {
+      "class": "Clear Reply",
+      "precision": 0.25,
+      "recall": 0.2532,
+      "f1": 0.2516,
+      "support": 79
+    },
+    {
+      "class": "Ambivalent",
+      "precision": 0.6881,
+      "recall": 0.7282,
+      "f1": 0.7075,
+      "support": 206
+    },
+    {
+      "class": "Clear Non-Reply",
+      "precision": 0.3,
+      "recall": 0.1304,
+      "f1": 0.1818,
+      "support": 23
+    }
+  ],
+  "confusion": [
+    [
+      20,
+      54,
+      5
+    ],
+    [
+      54,
+      150,
+      2
+    ],
+    [
+      6,
+      14,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "rows": 3756,
+  "unique_pairs": 2253,
+  "duplicate_rows": 1503,
+  "duplicate_rate": 0.4002,
+  "conflict_pairs": 468,
+  "test_exact_seen_in_train": 0.0,
+  "group_split": {
+    "n_train": 2785,
+    "n_test": 663,
+    "accuracy": 0.5581,
+    "macro_f1": 0.4055
+  }
+}

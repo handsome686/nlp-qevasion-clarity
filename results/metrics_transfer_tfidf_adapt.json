@@ -1,0 +1,42 @@
+{
+  "tag": "transfer_tfidf_adapt",
+  "n": 2000,
+  "accuracy": 0.5025,
+  "macro_f1": 0.4965,
+  "weighted_f1": 0.4979,
+  "classes": [
+    "Clear Reply",
+    "Clear Non-Reply"
+  ],
+  "per_class": [
+    {
+      "class": "Clear Reply",
+      "precision": 0.4881,
+      "recall": 0.4014,
+      "f1": 0.4406,
+      "support": 974
+    },
+    {
+      "class": "Clear Non-Reply",
+      "precision": 0.5129,
+      "recall": 0.5984,
+      "f1": 0.5524,
+      "support": 1026
+    }
+  ],
+  "confusion": [
+    [
+      391,
+      583
+    ],
+    [
+      410,
+      614
+    ]
+  ],
+  "pred_dist": {
+    "Clear Reply": 0.4005,
+    "Ambivalent": 0.001,
+    "Clear Non-Reply": 0.5985
+  }
+}

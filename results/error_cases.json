@@ -1,0 +1,47 @@
+[
+  {
+    "id": "qe_03491",
+    "q": "Q. Mr. President, back to the economy for a moment. The Fed took its half-point rate cut …",
+    "a": "Roger, I do not comment on the decisions made by the Fed. I will comment on Ben Bernanke; I think he's doing a fine job. …",
+    "gold_cn": "模棱两可",
+    "pred_cn": "明确不回答",
+    "type": "标签边界模糊",
+    "note": "问题问的是降息够不够、还会不会有别的措施。回答开头一句“我不评论美联储的决定”很像拒答，但紧接着评论了伯南克、转到财政政策、又批评国会加税。标注者判它模棱两可，因为它确实回应了一部分；模型只抓住 not comment 这个否定句式就判成明确不回答，说明它对“先拒后答”这种结构没有分辨力。"
+  },
+  {
+    "id": "qe_03647",
+    "q": "Q. Mr. President, you've talked about the need for robust action on your country's defic …",
+    "a": "Well, on your second question, Mr. McKinnon, we have proceeded through all the processes required under our extradition  …",
+    "gold_cn": "模棱两可",
+    "pred_cn": "明确回答",
+    "type": "部分回答",
+    "note": "同一位记者问了两个问题：对英美在债务问题上谁带头的看法，以及引渡案的处理。回答开口就说“关于你第二个问题”，把引渡案交代得很清楚，对第一个问题只有一句“每个国家情况不同”。这类只答一半的回答在数据里标成模棱两可，模型看到长回答里有实质内容就判成明确回答。这条问答在数据里还出现了一次（qe_03563 与它逐字相同，标签也相同），重复样本会放大这类错误的权重。"
+  },
+  {
+    "id": "qe_03725",
+    "q": "Q. Thank you, Mr. President. Your own military commander suggests that in Iraq, the Iraq …",
+    "a": "David Petraeus, the general on the ground, will be bringing his recommendations back to the Congress on or about Septemb …",
+    "gold_cn": "明确不回答",
+    "pred_cn": "模棱两可",
+    "type": "主题转移与拖延",
+    "note": "回答是“等 Petraeus 9 月 15 日把建议交上来再说，我不想预先判断”。问题问的是美军要不要继续留驻、伊拉克部队能不能接手，回答一个字都没说，只是把决定推给一份还没出的报告。标注者判明确不回答，模型因为回答里出现了具体人名、日期和报告，判成模棱两可。拖延式回避恰好是“信息量不少、回应为零”的典型，也是词面特征最容易上当的一类。"
+  },
+  {
+    "id": "qe_03480",
+    "q": "Q. But Americans are hearing about this every day. So could you flesh out, perhaps, some …",
+    "a": "No, I appreciate you trying to drag me in the '08 race. And this is the first attempt to do so, and I can understand why …",
+    "gold_cn": "明确不回答",
+    "pred_cn": "明确回答",
+    "type": "隐式回避",
+    "note": "回答第一句“No, I appreciate you trying to drag me in the '08 race”，明确表示不接这个话头，后面整段转到油价、食品价格、学生贷款。这是隐式回避里最常见的一种：先声明不答，再换一个自己愿意谈的话题。模型把后面那串“我们关心……”当成了实质内容，判成明确回答，而标注者认定它没有回答“你更认同麦凯恩还是奥巴马”。"
+  },
+  {
+    "id": "qe_03639",
+    "q": "Q. Good afternoon. This question is to the three leaders. The stock exchange mar-kets—th …",
+    "a": "Well, to answer the first question, there's the financial problem, which is quite delicate in several markets. What I ca …",
+    "gold_cn": "明确回答",
+    "pred_cn": "模棱两可",
+    "type": "长而空泛",
+    "note": "三位领导人的联合记者会，问题问的是“离股灾有多近、采取了什么措施”。回答先说“金融问题相当微妙”，然后讲墨西哥的银行体系很稳健、各国央行投放了流动性，绕了七百多词，始终没有正面说“有多近”。标注者判明确回答（毕竟给了实质信息），模型因为满篇是背景铺垫判成模棱两可。这条说明长度和“空泛”不是一回事，模型没法用长度替代判断。"
+  }
+]

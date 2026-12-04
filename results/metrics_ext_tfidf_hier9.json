@@ -1,0 +1,184 @@
+{
+  "tag": "ext_tfidf_hier9",
+  "n": 345,
+  "accuracy": 0.3623,
+  "macro_f1": 0.365,
+  "weighted_f1": 0.3584,
+  "classes": [
+    "Explicit",
+    "Implicit",
+    "Dodging",
+    "General",
+    "Deflection",
+    "Partial/half-answer",
+    "Declining to answer",
+    "Claims ignorance",
+    "Clarification"
+  ],
+  "per_class": [
+    {
+      "class": "Explicit",
+      "precision": 0.438,
+      "recall": 0.5048,
+      "f1": 0.469,
+      "support": 105
+    },
+    {
+      "class": "Implicit",
+      "precision": 0.1538,
+      "recall": 0.1633,
+      "f1": 0.1584,
+      "support": 49
+    },
+    {
+      "class": "Dodging",
+      "precision": 0.3585,
+      "recall": 0.2676,
+      "f1": 0.3065,
+      "support": 71
+    },
+    {
+      "class": "General",
+      "precision": 0.3143,
+      "recall": 0.2821,
+      "f1": 0.2973,
+      "support": 39
+    },
+    {
+      "class": "Deflection",
+      "precision": 0.3415,
+      "recall": 0.3684,
+      "f1": 0.3544,
+      "support": 38
+    },
+    {
+      "class": "Partial/half-answer",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 8
+    },
+    {
+      "class": "Declining to answer",
+      "precision": 0.6154,
+      "recall": 0.5714,
+      "f1": 0.5926,
+      "support": 14
+    },
+    {
+      "class": "Claims ignorance",
+      "precision": 0.4667,
+      "recall": 0.5833,
+      "f1": 0.5185,
+      "support": 12
+    },
+    {
+      "class": "Clarification",
+      "precision": 0.625,
+      "recall": 0.5556,
+      "f1": 0.5882,
+      "support": 9
+    }
+  ],
+  "confusion": [
+    [
+      53,
+      17,
+      11,
+      9,
+      11,
+      1,
+      2,
+      1,
+      0
+    ],
+    [
+      16,
+      8,
+      7,
+      5,
+      7,
+      2,
+      1,
+      2,
+      1
+    ],
+    [
+      29,
+      10,
+      19,
+      4,
+      3,
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      13,
+      7,
+      4,
+      11,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      7,
+      4,
+      4,
+      14,
+      1,
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      1,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      3,
+      0,
+      0,
+      0,
+      8,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      7,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5
+    ]
+  ]
+}

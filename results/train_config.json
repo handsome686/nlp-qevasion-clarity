@@ -1,0 +1,12 @@
+{
+  "max_len": 256,
+  "batch": 8,
+  "lr": "3e-5",
+  "epochs": 3,
+  "warmup": "10%",
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "seed": 42,
+  "hardware": "NVIDIA GeForce GTX 1650 (4GB), torch 2.6.0+cu124",
+  "step_time_sec": 1.0
+}

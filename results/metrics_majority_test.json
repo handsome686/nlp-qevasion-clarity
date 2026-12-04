@@ -1,0 +1,52 @@
+{
+  "tag": "majority_test",
+  "n": 308,
+  "accuracy": 0.6688,
+  "macro_f1": 0.2672,
+  "weighted_f1": 0.5361,
+  "classes": [
+    "Clear Reply",
+    "Ambivalent",
+    "Clear Non-Reply"
+  ],
+  "per_class": [
+    {
+      "class": "Clear Reply",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 79
+    },
+    {
+      "class": "Ambivalent",
+      "precision": 0.6688,
+      "recall": 1.0,
+      "f1": 0.8016,
+      "support": 206
+    },
+    {
+      "class": "Clear Non-Reply",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 23
+    }
+  ],
+  "confusion": [
+    [
+      0,
+      79,
+      0
+    ],
+    [
+      0,
+      206,
+      0
+    ],
+    [
+      0,
+      23,
+      0
+    ]
+  ]
+}

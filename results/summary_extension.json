@@ -1,0 +1,493 @@
+{
+  "consistency": {
+    "n": 3448,
+    "unique_mapping_rate": 1.0,
+    "cond_entropy_bits": 0.0,
+    "fine_per_coarse": {
+      "Clear Reply": 1,
+      "Ambivalent": 5,
+      "Clear Non-Reply": 3
+    },
+    "table": [
+      {
+        "细粒度标签": "Explicit",
+        "Clear Reply": 1052,
+        "Ambivalent": 0,
+        "Clear Non-Reply": 0
+      },
+      {
+        "细粒度标签": "Implicit",
+        "Clear Reply": 0,
+        "Ambivalent": 488,
+        "Clear Non-Reply": 0
+      },
+      {
+        "细粒度标签": "Dodging",
+        "Clear Reply": 0,
+        "Ambivalent": 706,
+        "Clear Non-Reply": 0
+      },
+      {
+        "细粒度标签": "General",
+        "Clear Reply": 0,
+        "Ambivalent": 386,
+        "Clear Non-Reply": 0
+      },
+      {
+        "细粒度标签": "Deflection",
+        "Clear Reply": 0,
+        "Ambivalent": 381,
+        "Clear Non-Reply": 0
+      },
+      {
+        "细粒度标签": "Partial/half-answer",
+        "Clear Reply": 0,
+        "Ambivalent": 79,
+        "Clear Non-Reply": 0
+      },
+      {
+        "细粒度标签": "Declining to answer",
+        "Clear Reply": 0,
+        "Ambivalent": 0,
+        "Clear Non-Reply": 145
+      },
+      {
+        "细粒度标签": "Claims ignorance",
+        "Clear Reply": 0,
+        "Ambivalent": 0,
+        "Clear Non-Reply": 119
+      },
+      {
+        "细粒度标签": "Clarification",
+        "Clear Reply": 0,
+        "Ambivalent": 0,
+        "Clear Non-Reply": 92
+      }
+    ]
+  },
+  "tfidf": {
+    "coarse": {
+      "tag": "ext_tfidf_coarse",
+      "n": 345,
+      "accuracy": 0.5913,
+      "macro_f1": 0.5817,
+      "weighted_f1": 0.5957,
+      "classes": [
+        "Clear Reply",
+        "Ambivalent",
+        "Clear Non-Reply"
+      ],
+      "per_class": [
+        {
+          "class": "Clear Reply",
+          "precision": 0.438,
+          "recall": 0.5048,
+          "f1": 0.469,
+          "support": 105
+        },
+        {
+          "class": "Ambivalent",
+          "precision": 0.6862,
+          "recall": 0.6293,
+          "f1": 0.6565,
+          "support": 205
+        },
+        {
+          "class": "Clear Non-Reply",
+          "precision": 0.6111,
+          "recall": 0.6286,
+          "f1": 0.6197,
+          "support": 35
+        }
+      ],
+      "confusion": [
+        [
+          53,
+          49,
+          3
+        ],
+        [
+          65,
+          129,
+          11
+        ],
+        [
+          3,
+          10,
+          22
+        ]
+      ],
+      "derived_coarse_acc": 0.5913
+    },
+    "flat": {
+      "tag": "ext_tfidf_flat9",
+      "n": 345,
+      "accuracy": 0.3739,
+      "macro_f1": 0.3666,
+      "weighted_f1": 0.3712,
+      "classes": [
+        "Explicit",
+        "Implicit",
+        "Dodging",
+        "General",
+        "Deflection",
+        "Partial/half-answer",
+        "Declining to answer",
+        "Claims ignorance",
+        "Clarification"
+      ],
+      "per_class": [
+        {
+          "class": "Explicit",
+          "precision": 0.4463,
+          "recall": 0.5143,
+          "f1": 0.4779,
+          "support": 105
+        },
+        {
+          "class": "Implicit",
+          "precision": 0.1837,
+          "recall": 0.1837,
+          "f1": 0.1837,
+          "support": 49
+        },
+        {
+          "class": "Dodging",
+          "precision": 0.375,
+          "recall": 0.2958,
+          "f1": 0.3307,
+          "support": 71
+        },
+        {
+          "class": "General",
+          "precision": 0.3243,
+          "recall": 0.3077,
+          "f1": 0.3158,
+          "support": 39
+        },
+        {
+          "class": "Deflection",
+          "precision": 0.375,
+          "recall": 0.3947,
+          "f1": 0.3846,
+          "support": 38
+        },
+        {
+          "class": "Partial/half-answer",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8
+        },
+        {
+          "class": "Declining to answer",
+          "precision": 0.5455,
+          "recall": 0.4286,
+          "f1": 0.48,
+          "support": 14
+        },
+        {
+          "class": "Claims ignorance",
+          "precision": 0.5,
+          "recall": 0.5833,
+          "f1": 0.5385,
+          "support": 12
+        },
+        {
+          "class": "Clarification",
+          "precision": 0.625,
+          "recall": 0.5556,
+          "f1": 0.5882,
+          "support": 9
+        }
+      ],
+      "confusion": [
+        [
+          54,
+          16,
+          10,
+          9,
+          10,
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          16,
+          9,
+          8,
+          5,
+          6,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          26,
+          10,
+          21,
+          5,
+          3,
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          11,
+          7,
+          5,
+          12,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          6,
+          4,
+          4,
+          15,
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          3,
+          0,
+          0,
+          0,
+          6,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          5
+        ]
+      ],
+      "derived_coarse_acc": 0.6029
+    },
+    "hier": {
+      "tag": "ext_tfidf_hier9",
+      "n": 345,
+      "accuracy": 0.3623,
+      "macro_f1": 0.365,
+      "weighted_f1": 0.3584,
+      "classes": [
+        "Explicit",
+        "Implicit",
+        "Dodging",
+        "General",
+        "Deflection",
+        "Partial/half-answer",
+        "Declining to answer",
+        "Claims ignorance",
+        "Clarification"
+      ],
+      "per_class": [
+        {
+          "class": "Explicit",
+          "precision": 0.438,
+          "recall": 0.5048,
+          "f1": 0.469,
+          "support": 105
+        },
+        {
+          "class": "Implicit",
+          "precision": 0.1538,
+          "recall": 0.1633,
+          "f1": 0.1584,
+          "support": 49
+        },
+        {
+          "class": "Dodging",
+          "precision": 0.3585,
+          "recall": 0.2676,
+          "f1": 0.3065,
+          "support": 71
+        },
+        {
+          "class": "General",
+          "precision": 0.3143,
+          "recall": 0.2821,
+          "f1": 0.2973,
+          "support": 39
+        },
+        {
+          "class": "Deflection",
+          "precision": 0.3415,
+          "recall": 0.3684,
+          "f1": 0.3544,
+          "support": 38
+        },
+        {
+          "class": "Partial/half-answer",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8
+        },
+        {
+          "class": "Declining to answer",
+          "precision": 0.6154,
+          "recall": 0.5714,
+          "f1": 0.5926,
+          "support": 14
+        },
+        {
+          "class": "Claims ignorance",
+          "precision": 0.4667,
+          "recall": 0.5833,
+          "f1": 0.5185,
+          "support": 12
+        },
+        {
+          "class": "Clarification",
+          "precision": 0.625,
+          "recall": 0.5556,
+          "f1": 0.5882,
+          "support": 9
+        }
+      ],
+      "confusion": [
+        [
+          53,
+          17,
+          11,
+          9,
+          11,
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          16,
+          8,
+          7,
+          5,
+          7,
+          2,
+          1,
+          2,
+          1
+        ],
+        [
+          29,
+          10,
+          19,
+          4,
+          3,
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          13,
+          7,
+          4,
+          11,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          7,
+          4,
+          4,
+          14,
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          3,
+          0,
+          0,
+          0,
+          8,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          5
+        ]
+      ],
+      "derived_coarse_acc": 0.5913
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# 原始数据与模型权重：体积大，用 src/prepare.py 和 src/download_model.py 重新拉
+data/raw/
+data/qnli/
+models/
+
+# prepare.py 生成的中间数据（可由脚本重新生成，不入库）
+data/*.csv
+!data/label_meta.json
+!data/crosstab_fine_coarse.csv
+
+# 文档生成中间产物、页面截图
+work/
+
+# 内部交接文档，不入库
+工作报告.md
+
+__pycache__/
+*.pyc
